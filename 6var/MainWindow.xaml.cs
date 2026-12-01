@@ -30,6 +30,8 @@ namespace _6var
         private void OnInputChanged(object sender, RoutedEventArgs e) => Calculate();
 
         private void Calculate()
+
+
         {
             ErrorTextBlock.Text = "";
 
